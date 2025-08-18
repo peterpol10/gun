@@ -65,7 +65,7 @@
     "@peculiar/webcrypto": "^1.1.1"
   },
   "devDependencies": {
-    "mocha": "^6.2.0",
+    "mocha": "^11.7.1",
     "ip": "^1.1.5",
     "aws-sdk": "^2.528.0",
     "emailjs": "^2.2.0",
