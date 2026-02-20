@@ -130,7 +130,7 @@
     "socket.io-client": "latest",
     "stats.js": "latest",
     "stream-browserify": "^3.0.0",
-    "swiper": "^11.2.6",
+    "swiper": "^12.1.2",
     "tailwind": "latest",
     "text-encoding": "^0.7.0",
     "three": "latest",
